@@ -1,6 +1,6 @@
 # 📊 Site24x7 Terraform Provider — API Coverage Report
 
-**Generated:** 2026-11-16 17:40:40 UTC  
+**Generated:** 2026-11-23 19:39:57 UTC  
 **Provider:** [site24x7/terraform-provider-site24x7](https://github.com/site24x7/terraform-provider-site24x7)  
 **Branch:** `main`
 
@@ -146,7 +146,7 @@ Overall: [████████████████████░░░�
 </details>
 
 <details>
-<summary>✅ Implemented Resources (46)</summary>
+<summary>✅ Implemented Resources (47)</summary>
 
 | Resource Name |
 |---------------|
@@ -160,6 +160,7 @@ Overall: [████████████████████░░░�
 | `site24x7_credential_profile` |
 | `site24x7_cron_monitor` |
 | `site24x7_customer` |
+| `site24x7_databricks_monitor` |
 | `site24x7_dns_server_monitor` |
 | `site24x7_domain_expiry_monitor` |
 | `site24x7_ftp_transfer_monitor` |
@@ -234,4 +235,4 @@ Overall: [████████████████████░░░�
 
 ---
 
-*Report generated automatically by [site24x7-api-terraform-coverage](https://github.com/vinoth-kanagaraj-14883/site24x7-api-terraform-coverage) · 2026-11-16 17:40:40 UTC*
+*Report generated automatically by [site24x7-api-terraform-coverage](https://github.com/vinoth-kanagaraj-14883/site24x7-api-terraform-coverage) · 2026-11-23 19:39:57 UTC*

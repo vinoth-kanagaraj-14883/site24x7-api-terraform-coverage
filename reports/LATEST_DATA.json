@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T17:40:40.454640+00:00",
+  "generated_at": "2026-11-23T19:39:57.145352+00:00",
   "provider_repo": "site24x7/terraform-provider-site24x7",
   "provider_branch": "main",
   "summary": {
@@ -1050,6 +1050,7 @@
     "site24x7_credential_profile",
     "site24x7_cron_monitor",
     "site24x7_customer",
+    "site24x7_databricks_monitor",
     "site24x7_dns_server_monitor",
     "site24x7_domain_expiry_monitor",
     "site24x7_ftp_transfer_monitor",
